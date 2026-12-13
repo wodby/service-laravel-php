@@ -57,25 +57,25 @@ labels:
 options:
 - version: '8.4'
   default: true
-  tag: 8.4-r22
-  digest: sha256:eb7114f236edc3e51bc5404797169b2c647c684974ec8a751dd8e931e3aed632
-  devTag: 8.4-dev-r22
-  devDigest: sha256:758da553eca299b74a7177c18633cccb74c3d7829c6fdcf2c892586f7b5ea6bd
+  tag: 8.4-r23
+  digest: sha256:bc823e592cc831d02f71e5ea82a32af7b6364d65f39f8f7ae31e1ae73fda4fac
+  devTag: 8.4-dev-r23
+  devDigest: sha256:ea6d9071b010c4d31730601113e96116c69284d6b9a0318966b53191f6fc8260
 - version: '8.5'
-  tag: 8.5-r22
-  digest: sha256:bb9d1a69481ca8360e6edbed91c9142a5bb34180dd4e3058976e777c7e4ea4c3
-  devTag: 8.5-dev-r22
-  devDigest: sha256:01c111be544539ac1b96eb94adfe4d2bc262c26a86529c171e15721da096b827
+  tag: 8.5-r23
+  digest: sha256:adb124d571ea88b14b1c1150de7c71e5b0475f63c2028bf4c4d1773810696d24
+  devTag: 8.5-dev-r23
+  devDigest: sha256:41c681baf1ce9721546317002423d79bb01d9ec852b4d54113da323324a28cd4
 - version: '8.3'
-  tag: 8.3-r22
-  digest: sha256:66fa7fff769a5ca94e8af459ad06208e3aa4f83e8588819644219309b71cd12c
-  devTag: 8.3-dev-r22
-  devDigest: sha256:27e09d7a8d4ed2654cc29ee624f3d09a30bb01ae99ff4f1d0f7915fb5ade7f08
+  tag: 8.3-r23
+  digest: sha256:fb67e30f8faa497b4b5901586573f397ded63cd4b3566e6cb202e5c963a22dcb
+  devTag: 8.3-dev-r23
+  devDigest: sha256:462a59d9db9b67f0672e671cfb9b0db268e7c0115dc9fa3fd2aeb9c3cf1b9f36
 - version: '8.2'
-  tag: 8.2-r22
-  digest: sha256:f0549555d5809404880841d7fe8c5219b9ab8f003ff991d2481ff03cd55a2cd3
-  devTag: 8.2-dev-r22
-  devDigest: sha256:1fc084e8d7e7feba3895c0b7c5ab8e6a9a869b2c46d1305e77e0efd388e516b4
+  tag: 8.2-r23
+  digest: sha256:0ff522766c6ba3c390dbd0ba4c02e359c69500ac6802427a77cf67c967ba6aeb
+  devTag: 8.2-dev-r23
+  devDigest: sha256:28fde13f6dc7aa3b63b9efc613e07f11e68f6dbcbb9fa04f0891e09c11bc3621
 env:
 - name: APP_KEY
   value: '{{app_key}}'
