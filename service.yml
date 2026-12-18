@@ -3,7 +3,7 @@ type: service
 from: php
 guidance: GUIDANCE.md
 fromVersionConstraint: "^3.0.0"
-fromVersion: "3.4.9"
+fromVersion: "3.4.10"
 title: PHP (Laravel)
 
 links:
@@ -57,25 +57,25 @@ labels:
 options:
 - version: '8.4'
   default: true
-  tag: 8.4-r23
-  digest: sha256:bc823e592cc831d02f71e5ea82a32af7b6364d65f39f8f7ae31e1ae73fda4fac
-  devTag: 8.4-dev-r23
-  devDigest: sha256:ea6d9071b010c4d31730601113e96116c69284d6b9a0318966b53191f6fc8260
+  tag: 8.4-r24
+  digest: sha256:44a944a574b65af58e6e3f0d31e9d59b7fa0f6ef3f6af2434807330062ff2d51
+  devTag: 8.4-dev-r24
+  devDigest: sha256:20ccb973ae114768e2a3f66e8bb54d00d19cb68889a47e436499c3167dde4f8b
 - version: '8.5'
-  tag: 8.5-r23
-  digest: sha256:adb124d571ea88b14b1c1150de7c71e5b0475f63c2028bf4c4d1773810696d24
-  devTag: 8.5-dev-r23
-  devDigest: sha256:41c681baf1ce9721546317002423d79bb01d9ec852b4d54113da323324a28cd4
+  tag: 8.5-r24
+  digest: sha256:50885cb5d60fb4a1daf4852fe73ab9221bde3b70d4fb769b5be381d851d0ed77
+  devTag: 8.5-dev-r24
+  devDigest: sha256:778807f1e23468f491d351a1de04c8437204e74aa43e35f850252d7576db2517
 - version: '8.3'
-  tag: 8.3-r23
-  digest: sha256:fb67e30f8faa497b4b5901586573f397ded63cd4b3566e6cb202e5c963a22dcb
-  devTag: 8.3-dev-r23
-  devDigest: sha256:462a59d9db9b67f0672e671cfb9b0db268e7c0115dc9fa3fd2aeb9c3cf1b9f36
+  tag: 8.3-r24
+  digest: sha256:359da3fd1630ca820bd083354e45d210bd14a9cc244737cc4afa2906a02bc195
+  devTag: 8.3-dev-r24
+  devDigest: sha256:9e8640e81ac1ca32ccbb2476af7b3bfa0d8f55c3dac1464a6367a899b85b881c
 - version: '8.2'
-  tag: 8.2-r23
-  digest: sha256:0ff522766c6ba3c390dbd0ba4c02e359c69500ac6802427a77cf67c967ba6aeb
-  devTag: 8.2-dev-r23
-  devDigest: sha256:28fde13f6dc7aa3b63b9efc613e07f11e68f6dbcbb9fa04f0891e09c11bc3621
+  tag: 8.2-r24
+  digest: sha256:a44ee271cbc96089484d030415b93fbb8b0a8430a8a80325e144f5e27ac7ad02
+  devTag: 8.2-dev-r24
+  devDigest: sha256:4163f03515b806d214379a529ac22635c796243159ba52ee98de6dbcffb249af
 env:
 - name: APP_KEY
   value: '{{app_key}}'
